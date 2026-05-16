@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Seunfunmi",
+    "email": "seun@abuad.edu.ng",
+    "password": "seun2008",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Seunfunmi",
+    "email": "seun@gmail.com",
+    "password": "seun",
+    "role": "customer"
+  },
+  {
+    "id": 3,
+    "name": "Seunfunmi",
+    "email": "seun1@gmail.com",
+    "password": "2008",
+    "role": "customer"
+  }
+]

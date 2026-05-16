@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "price": 6000,
+    "category": "Finance",
+    "stock": 20,
+    "rating": 4.8,
+    "description": "A guide to financial independence and wealth building"
+  },
+  {
+    "id": 3,
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "price": 3000,
+    "category": "African Literature",
+    "stock": 18,
+    "rating": 4.7,
+    "description": "A classic Nigerian novel about tradition and change"
+  },
+  {
+    "id": 4,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "price": 4500,
+    "category": "Fiction",
+    "stock": 12,
+    "rating": 4.6,
+    "description": "A journey of following your dreams"
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas Cormen",
+    "price": 25000,
+    "category": "Computer Science",
+    "stock": 6,
+    "rating": 4.5,
+    "description": "The most comprehensive algorithms textbook"
+  },
+  {
+    "id": 6,
+    "title": "Purple Hibiscus",
+    "author": "Chimamanda Adichie",
+    "price": 4000,
+    "category": "African Literature",
+    "stock": 8,
+    "rating": 4.7,
+    "description": "A story of faith and freedom"
+  }
+]
